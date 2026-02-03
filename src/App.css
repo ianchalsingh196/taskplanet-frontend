@@ -1,0 +1,110 @@
+/* --- Global Styles --- */
+:root {
+  --primary-gradient: linear-gradient(45deg, #1976d2 30%, #42a5f5 90%);
+  --hover-gradient: linear-gradient(45deg, #1565c0 30%, #1976d2 90%);
+  --bg-color: #f0f2f5; /* Soft professional gray background */
+  --card-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  --hover-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-color) !important; /* Forces background to soft gray */
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* --- Smooth Transitions for Hover Effects --- */
+* {
+  transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+/* --- Container Polish --- */
+.App {
+  min-height: 100vh;
+}
+
+/* --- Custom Scrollbar --- */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-color);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e0;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a0aec0;
+}
+
+/* --- Professional Card Hover Lift --- */
+.MuiCard-root {
+  border: 1px solid rgba(0, 0, 0, 0.05) !important;
+  box-shadow: var(--card-shadow) !important;
+  border-radius: 16px !important; /* Modern rounded corners */
+}
+
+.MuiCard-root:hover {
+  transform: translateY(-4px); /* Subtle lift on hover */
+  box-shadow: var(--hover-shadow) !important;
+}
+
+/* --- Button Enhancements --- */
+.MuiButton-containedPrimary {
+  background: var(--primary-gradient) !important;
+  border-radius: 10px !important;
+  text-transform: none !important; /* Professional casing over all-caps */
+  font-weight: 600 !important;
+  box-shadow: 0 3px 5px 2px rgba(33, 150, 243, .3) !important;
+}
+
+.MuiButton-containedPrimary:hover {
+  background: var(--hover-gradient) !important;
+  filter: brightness(1.05);
+}
+
+/* --- Navbar Glassmorphism --- */
+/* .MuiAppBar-root {
+  background: rgba(255, 255, 255, 0.8) !important;
+  backdrop-filter: blur(12px); /* Modern blur effect */
+  /* border-bottom: 1px solid rgba(0, 0, 0, 0.08) !important;
+  box-shadow: none !important; */
+/* } */
+
+/* --- Navbar Glassmorphism --- */
+.MuiAppBar-root {
+  background: rgba(255, 255, 255, 0.8) !important;
+
+  /* Glass blur (fixed) */
+  -webkit-backdrop-filter: blur(12px); /* Safari */
+  backdrop-filter: blur(12px);          /* Modern browsers */
+
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08) !important;
+  box-shadow: none !important;
+}
+
+
+/* --- Input Field Polish --- */
+.MuiOutlinedInput-root {
+  border-radius: 12px !important;
+  background-color: #ffffff;
+}
+
+.MuiOutlinedInput-root.Mui-focused {
+  background-color: #fff;
+  box-shadow: 0 0 0 4px rgba(25, 118, 210, 0.1);
+}
+
+/* --- Auth Page Adjustments --- */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+}
